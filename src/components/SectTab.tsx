@@ -24,7 +24,7 @@ export const SectTab: React.FC<SectTabProps> = ({
   onBuyItem,
 }) => {
   const [tickerList, setTickerList] = useState<string[]>([
-    '真傳弟子 蕭炎 祭出八荒玄火，重創魔猿 3,420 傷害！',
+    '真傳弟子 林墨 祭出八荒玄火，重創魔猿 3,420 傷害！',
     '內門長老 雲中子 運轉翻天手，造成 4,800 傷害！',
     '太玄劍宗弟子 祭出七星龍泉劍，凌空斬擊 2,100 傷害！',
   ]);
@@ -36,7 +36,7 @@ export const SectTab: React.FC<SectTabProps> = ({
     const discipleNames = [
       '太上長老 虛雲子',
       '真傳師姐 洛璃',
-      '內門弟子 韓立',
+      '內門弟子 沈青川',
       '劍堂堂主 孤鴻子',
       '百草峰長老 靈藥老人',
       '外門執事 王通',

@@ -1,6 +1,6 @@
 /**
  * Cultivation Game Type Definitions & Configuration
- * 《一念逍遙》風格水墨修仙
+ * 原創水墨修仙
  */
 
 export type CultivationPath = 'fa' | 'ti';

@@ -250,7 +250,7 @@ export const CaveTab: React.FC<CaveTabProps> = ({
           <div className="p-3 rounded bg-gradient-to-r from-[#ece4d4] to-[#f4efe6] border border-[#cbbea5] shadow-inner text-center">
             <Award className="w-4 h-4 text-[#9e2a2b] mx-auto mb-1" />
             <p className="text-xs text-[#4a4641] font-calligraphy tracking-widest leading-relaxed">
-              「仙路漫漫，一念成魔，一念逍遙。凡人修真，唯持之以恆，運轉周天，方可窺得天道。」
+              「仙路漫漫，一念成魔，一念成仙。凡人修行，唯持之以恆，運轉周天，方可窺得天道。」
             </p>
             <div className="text-[10px] text-[#8c8577] mt-1 font-mono">
               —— 逍遙祖師 · 傳道玉簡
