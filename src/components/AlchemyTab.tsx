@@ -2,7 +2,7 @@ import React, { useState } from 'react';
 import { PILL_RECIPES, PillRecipe } from '../types/cultivation';
 import { sound } from '../utils/audio';
 import { Sparkles, Flame, CheckCircle, Package } from 'lucide-react';
-import cauldronImg from '../assets/images/alchemy_furnace_art_1790866746653.jpg';
+import cauldronImg from '../assets/images/alchemy_furnace_art_1790866746653.webp';
 
 interface AlchemyTabProps {
   herbs: number;

@@ -31,7 +31,7 @@ import { BagModal } from './components/BagModal';
 import { AchievementsModal, Milestone } from './components/AchievementsModal';
 
 import { Castle, Compass, Flame, ShieldAlert, Sparkles, Feather } from 'lucide-react';
-import landscapeBg from './assets/images/ink_landscape_bg_1790866733505.jpg';
+import landscapeBg from './assets/images/ink_landscape_bg_1790866733505.webp';
 
 export default function App() {
   const [player, setPlayer] = useState<PlayerState>(() => loadSavedGame());

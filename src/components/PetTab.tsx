@@ -2,7 +2,7 @@ import React from 'react';
 import { PetData, PET_CATALOG } from '../types/cultivation';
 import { sound } from '../utils/audio';
 import { Sparkles, HeartHandshake, ShieldCheck, Egg, Zap } from 'lucide-react';
-import beastImg from '../assets/images/spirit_beasts_art_1790866758112.jpg';
+import beastImg from '../assets/images/spirit_beasts_art_1790866758112.webp';
 
 interface PetTabProps {
   pet: PetData | null;

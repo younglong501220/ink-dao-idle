@@ -2,7 +2,7 @@ import React, { useState, useEffect } from 'react';
 import { SECT_SHOP_ITEMS } from '../types/cultivation';
 import { sound } from '../utils/audio';
 import { Swords, ShieldAlert, ShoppingBag, Sparkles, Trophy } from 'lucide-react';
-import bossImg from '../assets/images/demon_ape_boss_art_1790866770506.jpg';
+import bossImg from '../assets/images/demon_ape_boss_art_1790866770506.webp';
 
 interface SectTabProps {
   bossHp: number;
